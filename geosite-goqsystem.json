@@ -1,0 +1,14 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "goqsystem.com",
+                "goq.co.jp"
+            ],
+            "domain_suffix": [
+                ".goqsystem.com",
+                ".goq.co.jp"
+            ]
+        }
+    ]
+}
